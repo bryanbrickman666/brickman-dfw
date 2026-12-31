@@ -3,7 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f6f3ec">
+    <meta name="theme-color" content="#031b43">
+    <link rel="icon" type="image/png" href="assets/brickman-monogram.png">
     <meta
       name="description"
       content="Brickman DFW offers real estate services for home buyers and sellers across the Dallas-Fort Worth area. Call (214) 663-4686 to start a conversation."
@@ -49,15 +50,15 @@
     <style>
       :root {
         color-scheme: light;
-        --ink: #192e37;
-        --muted: #596c70;
+        --ink: #031b43;
+        --muted: #536079;
         --paper: #f6f3ec;
         --white: #fffefa;
-        --line: #dce2dc;
-        --forest: #244b49;
-        --forest-dark: #183a39;
-        --rust: #b96849;
-        --gold: #e4b769;
+        --line: #d8dde6;
+        --forest: #031b43;
+        --forest-dark: #02132f;
+        --rust: #c5913a;
+        --gold: #c5913a;
         font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
         font-synthesis: none;
         text-rendering: optimizeLegibility;
@@ -125,24 +126,13 @@
       .brand {
         display: inline-flex;
         align-items: center;
-        gap: 11px;
-        font-size: 0.82rem;
-        font-weight: 750;
-        letter-spacing: 0.13em;
         text-decoration: none;
       }
 
-      .brand-mark {
-        display: grid;
-        width: 38px;
-        height: 38px;
-        place-items: center;
-        border-radius: 5px 12px 5px 12px;
-        background: var(--forest);
-        color: white;
-        font-family: Georgia, serif;
-        font-size: 1.25rem;
-        letter-spacing: 0;
+      .brand-logo {
+        display: block;
+        width: 210px;
+        height: auto;
       }
 
       .header-right,
@@ -268,7 +258,7 @@
       }
 
       .button-secondary:hover {
-        background: #e9eee8;
+        background: #eef0f3;
       }
 
       .hero-art {
@@ -277,7 +267,7 @@
         margin: 0;
         border: 1px solid rgb(25 46 55 / 10%);
         border-radius: 180px 180px 8px 8px;
-        background: #dce6dc;
+        background: #d8dde6;
         box-shadow: 0 28px 70px rgb(31 58 56 / 12%);
       }
 
@@ -311,7 +301,7 @@
       }
 
       .art-caption span:last-child {
-        color: #e8c98c;
+        color: #dcbf7a;
         font-size: 0.7rem;
         font-weight: 700;
         letter-spacing: 0.12em;
@@ -398,7 +388,7 @@
       }
 
       .service-card:nth-child(2) {
-        background: #e9eee8;
+        background: #eef0f3;
       }
 
       .service-kicker {
@@ -442,7 +432,7 @@
       }
 
       .approach .eyebrow {
-        color: #b8d0bf;
+        color: #dcc58f;
       }
 
       .approach .section-heading h2 {
@@ -467,7 +457,7 @@
       .step-number {
         display: block;
         margin-bottom: 30px;
-        color: #e8c98c;
+        color: #dcbf7a;
         font-family: Georgia, "Times New Roman", serif;
         font-size: 1.1rem;
       }
@@ -501,10 +491,10 @@
         overflow: hidden;
         border-radius: 5px;
         background:
-          radial-gradient(circle at 50% 48%, rgb(228 183 105 / 60%) 0 5%, transparent 5.3%),
+          radial-gradient(circle at 50% 48%, rgb(197 145 58 / 60%) 0 5%, transparent 5.3%),
           radial-gradient(circle at 50% 48%, transparent 0 17%, rgb(255 255 255 / 55%) 17.2% 17.7%, transparent 18%),
           radial-gradient(circle at 50% 48%, transparent 0 31%, rgb(255 255 255 / 40%) 31.2% 31.7%, transparent 32%),
-          linear-gradient(145deg, #dce6dc, #c8d7cd);
+          linear-gradient(145deg, #edf0f4, #d8dde6);
       }
 
       .area-mark {
@@ -524,6 +514,13 @@
         font-family: Georgia, "Times New Roman", serif;
         font-size: 1.25rem;
         line-height: 1.1;
+      }
+
+      .area-mark img {
+        width: 126px;
+        height: 126px;
+        object-fit: cover;
+        border-radius: 50%;
       }
 
       .area-copy h2 {
@@ -597,7 +594,7 @@
         gap: 35px;
         padding: clamp(34px, 6vw, 68px);
         border-radius: 6px;
-        background: #e9eee8;
+        background: #eef0f3;
       }
 
       .contact h2 {
@@ -631,12 +628,6 @@
         border-top: 1px solid var(--line);
         color: var(--muted);
         font-size: 0.84rem;
-      }
-
-      .footer-brand {
-        color: var(--ink);
-        font-weight: 750;
-        letter-spacing: 0.09em;
       }
 
       .site-footer p {
@@ -701,12 +692,10 @@
 
         .brand {
           gap: 8px;
-          font-size: 0.72rem;
         }
 
-        .brand-mark {
-          width: 34px;
-          height: 34px;
+        .brand-logo {
+          width: 170px;
         }
 
         .main-nav {
@@ -824,8 +813,7 @@
 
     <header class="site-header container">
       <a class="brand" href="#home" aria-label="Brickman DFW home">
-        <span class="brand-mark" aria-hidden="true">B</span>
-        <span>BRICKMAN DFW</span>
+        <img class="brand-logo" src="assets/brickman-primary.svg" alt="Brickman Real Estate">
       </a>
       <div class="header-right">
         <nav class="main-nav" aria-label="Main navigation">
@@ -874,7 +862,7 @@
               </pattern>
             </defs>
             <rect width="600" height="630" fill="url(#sky)"/>
-            <circle cx="444" cy="145" r="62" fill="#e6bc70" opacity=".9"/>
+            <circle cx="444" cy="145" r="62" fill="#c5913a" opacity=".9"/>
             <path d="M0 360 92 323l65 25 87-67 94 77 83-48 89 29 90-60v351H0Z" fill="#91aa98"/>
             <path d="M0 424 107 382l94 30 86-45 86 40 87-32 140 42v213H0Z" fill="#78917e"/>
             <g fill="#425e57" opacity=".8">
@@ -889,7 +877,7 @@
             <path d="m116 421 182-137 188 137v13H116z" fill="#a85f45"/>
             <path d="m148 420 150-111 157 111v133H148z" fill="#f7f1e6"/>
             <path d="M280 553V433h76v120" fill="#31524e"/>
-            <circle cx="340" cy="492" r="4" fill="#e6bc70"/>
+            <circle cx="340" cy="492" r="4" fill="#c5913a"/>
             <rect x="177" y="437" width="64" height="61" fill="#8fb1aa"/>
             <path d="M209 437v61m-32-31h64" stroke="#f7f1e6" stroke-width="6"/>
             <rect x="386" y="437" width="44" height="61" fill="#8fb1aa"/>
@@ -994,7 +982,9 @@
 
       <section id="area" class="section container service-area" aria-labelledby="area-title">
         <div class="area-art" aria-hidden="true">
-          <div class="area-mark"><span>DFW<br>TX</span></div>
+          <div class="area-mark">
+            <img src="assets/brickman-monogram.png" alt="">
+          </div>
         </div>
         <div class="area-copy">
           <p class="eyebrow">Local real estate</p>
@@ -1059,7 +1049,7 @@
     </main>
 
     <footer class="site-footer container">
-      <p class="footer-brand">BRICKMAN DFW</p>
+      <img class="brand-logo" src="assets/brickman-primary.svg" alt="Brickman Real Estate">
       <p>Real estate services for Dallas-Fort Worth home buyers and sellers.</p>
       <a class="footer-phone" href="tel:+12146634686">(214) 663-4686</a>
     </footer>
